@@ -20,8 +20,8 @@ public class StudentGradeSystem {
             switch (choice) {
                 case 1 -> addStudent();
                 case 2 -> displayStudents();
-                //case 3 -> searchStudent();
-                //case 4 -> calculateAverage();
+                case 3 -> searchStudent();
+                case 4 -> calculateAverage();
                 case 5 -> {
                     System.out.println("Exiting...");
                     return;
